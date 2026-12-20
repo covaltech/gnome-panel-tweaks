@@ -1,0 +1,9 @@
+{
+  "uuid": "gnome-panel-tweaks@coval-tech.com",
+  "name": "Panel Tweaks",
+  "description": "Small GNOME panel tweaks: move the keyboard layout indicator into the panel's center box (handy with Dash to Panel, where that box can sit on the right), and hide the screen-sharing indicator, which shows during every remote desktop session and whose stop button ends the session on a misclick. Each tweak can be turned off in the preferences.",
+  "shell-version": ["50"],
+  "url": "https://github.com/covaltech/gnome-panel-tweaks",
+  "settings-schema": "org.gnome.shell.extensions.gnome-panel-tweaks",
+  "version": 1
+}

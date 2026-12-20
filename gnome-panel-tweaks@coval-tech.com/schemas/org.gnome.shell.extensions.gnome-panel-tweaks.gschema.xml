@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.gnome-panel-tweaks"
+          path="/org/gnome/shell/extensions/gnome-panel-tweaks/">
+    <key name="move-keyboard-indicator" type="b">
+      <default>true</default>
+      <summary>Move the keyboard layout indicator into the panel's center box</summary>
+      <description>With Dash to Panel, place the center box on the right (next to the system menu) to get the layout indicator there while the tray stays elsewhere.</description>
+    </key>
+    <key name="hide-screen-sharing-indicator" type="b">
+      <default>true</default>
+      <summary>Hide the screen-sharing indicator</summary>
+      <description>The indicator (with its stop button) shows whenever the screen is shared, for instance during a remote desktop session.</description>
+    </key>
+  </schema>
+</schemalist>
