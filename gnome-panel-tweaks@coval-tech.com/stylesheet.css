@@ -1,0 +1,16 @@
+/* Dash to Panel's notification badge as a plain red dot, without the count. Its label gets
+   an inline font size and height, which a stylesheet cannot override: the maximum sizes do.
+   The margins put it on the icon's top right corner, for a 48 px panel. */
+#dashtopanelScrollview .number-overlay.notification-badge {
+    background-color: #e5323b;
+    color: transparent;
+    width: 10px;
+    max-width: 10px;
+    min-height: 10px;
+    max-height: 10px;
+    margin: 5px 0 0 34px;
+    padding: 0;
+    border: none;
+    border-radius: 5px;
+    box-shadow: none;
+}

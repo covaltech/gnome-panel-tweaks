@@ -2,15 +2,15 @@
 
 Two small GNOME Shell extensions, to install together or apart:
 
-- [Panel Tweaks](#panel-tweaks): the keyboard layout indicator where you want it, and no
-  screen-sharing indicator.
+- [Panel Tweaks](#panel-tweaks): the keyboard layout indicator where you want it, no
+  screen-sharing indicator, and a red dot on the apps that have notifications.
 - [Last Browser](#last-browser): links open in the browser you used last.
 
 Tested on GNOME Shell 50 (Ubuntu 26.04).
 
 ## Panel Tweaks
 
-Two panel tweaks, each one switchable in the preferences:
+Three panel tweaks, the first two switchable in the preferences:
 
 - **Keyboard layout indicator in the center box.** GNOME keeps the layout indicator
   (`fr`, `en`…) with the tray icons. With [Dash to Panel](https://github.com/home-sweet-gnome/dash-to-panel),
@@ -20,6 +20,10 @@ Two panel tweaks, each one switchable in the preferences:
   for instance for the whole length of a GNOME Remote Desktop session, and its stop button
   ends the session on a misclick. Turn this off if you want the reminder for other screen
   shares.
+- **Red dot for notifications.** Dash to Panel can show how many notifications an open app
+  has; this draws a plain red dot on the icon's corner instead of the number, sized for a
+  48 px panel. Dash to Panel's own setting turns it on or off (`progress-show-count`, off by
+  default). The dot goes when the app gets the focus or its notifications are dismissed.
 
 GNOME restores its indicators whenever it rebuilds the panel (unlocking the screen, session
 mode changes); the extension re-applies its tweaks right after.
