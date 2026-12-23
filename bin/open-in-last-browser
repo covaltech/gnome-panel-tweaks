@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Open links in the browser that had the focus last, as the GNOME extension
+# last-browser@coval-tech.com remembers it. Without a link, start the first browser listed.
+# ~/.config/last-browser.conf holds one browser per line, the default one first:
+#   <desktop file name, without .desktop> = <command>
+# The command is split on spaces; $HOME is replaced, nothing else is interpreted.
+config="${XDG_CONFIG_HOME:-$HOME/.config}/last-browser.conf"
+state="${XDG_STATE_HOME:-$HOME/.local/state}/last-browser"
+
+last=""
+if [ $# -gt 0 ] && [ -r "$state" ]; then last="$(cat "$state")"; fi
+
+first="" chosen=""
+while IFS= read -r line || [ -n "$line" ]; do
+  case "$line" in '#'* | '') continue ;; *=*) ;; *) continue ;; esac
+  read -r id <<< "${line%%=*}"
+  command="${line#*=}"
+  [ -n "$first" ] || first="$command"
+  if [ -n "$last" ] && [ "$id" = "$last" ]; then chosen="$command"; fi
+done < "$config"
+
+read -ra words <<< "${chosen:-$first}"
+if [ ${#words[@]} -eq 0 ]; then
+  echo "open-in-last-browser: no browser in $config" >&2
+  exit 1
+fi
+exec "${words[@]//\$HOME/$HOME}" "$@"
