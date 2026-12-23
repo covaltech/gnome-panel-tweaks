@@ -1,0 +1,8 @@
+{
+  "uuid": "last-browser@coval-tech.com",
+  "name": "Last Browser",
+  "description": "Remembers which of your browsers had the focus last, so that the open-in-last-browser script opens links in that one instead of always the default browser. The browsers are listed in ~/.config/last-browser.conf.",
+  "shell-version": ["50"],
+  "url": "https://github.com/covaltech/gnome-panel-tweaks",
+  "version": 1
+}
